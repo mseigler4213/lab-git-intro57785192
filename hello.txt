@@ -2,3 +2,4 @@ Hello, Git World!
 And then goodbye!
 New content here
 This is an additional update to the file
+Small change
